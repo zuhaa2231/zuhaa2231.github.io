@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Book Now | Study with Zuhaa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:ital,wght@0,400;0,500;0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="bg-graph"></div>
+<div class="floaters" id="floaters"></div>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <div class="nav-inner">
+    <div class="brand">Study with Zuhaa<span class="dot">.</span></div>
+    <button class="nav-toggle" id="navToggle">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Me</a></li>
+      <li><a href="book.html" class="active">Book Now</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</div>
+
+<div class="page-hero reveal visible">
+  <h1>Book a Tutoring Session</h1>
+  <p>Pick a date on the calendar to see available times.</p>
+</div>
+
+<!-- BOOK NOW -->
+<section class="book-section">
+  <div class="container">
+    <div class="calendar-wrap reveal">
+      <div class="cal-header">
+        <button class="cal-nav-btn" id="prevMonth">‹</button>
+        <h3 id="calTitle">Month Year</h3>
+        <button class="cal-nav-btn" id="nextMonth">›</button>
+      </div>
+      <div class="cal-grid" id="calGrid"></div>
+      <div class="legend">
+        <span><i class="leg-avail"></i>Available</span>
+        <span><i class="leg-today"></i>Today</span>
+        <span><i class="leg-un"></i>Unavailable</span>
+      </div>
+
+      <div class="times-panel" id="timesPanel" style="display:none;">
+        <h4 id="timesTitle">Available times</h4>
+        <div class="time-grid" id="timeGrid"></div>
+      </div>
+
+      <form class="booking-form" id="bookingForm" style="display:none;">
+        <div class="field">
+          <label>Student Name</label>
+          <input type="text" required placeholder="e.g. Amara Khan">
+        </div>
+        <div class="field">
+          <label>Parent/Guardian Name</label>
+          <input type="text" required placeholder="e.g. Sana Khan">
+        </div>
+        <div class="field">
+          <label>Grade</label>
+          <select required id="gradeSelect">
+            <option value="">Select grade</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Email Address</label>
+          <input type="email" required placeholder="you@example.com">
+        </div>
+        <div class="field">
+          <label>Phone Number</label>
+          <input type="tel" required placeholder="(555) 555-5555">
+        </div>
+        <div class="field">
+          <label>Preferred Date</label>
+          <input type="text" id="preferredDateInput" readonly>
+        </div>
+        <div class="field">
+          <label>Preferred Time</label>
+          <input type="text" id="preferredTimeInput" readonly>
+        </div>
+        <div class="field full">
+          <label>Additional Notes</label>
+          <textarea placeholder="Anything Zuhaa should know before the session?"></textarea>
+        </div>
+        <div class="field full">
+          <button type="submit" class="btn btn-primary submit-btn">Submit Request</button>
+          <div class="confirm-msg" id="confirmMsg">✅ Your request has been sent! It's pending until Zuhaa reviews and accepts it.</div>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <h3>Study with Zuhaa</h3>
+  <p>Online Math Tutoring</p>
+  <p>Kindergarten–Grade 10</p>
+  <div class="foot-line">Copyright © 2026 Study with Zuhaa</div>
+</footer>
+
+<script src="storage.js"></script>
+<script src="script.js"></script>
+<script src="book.js"></script>
+</body>
+</html>

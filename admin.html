@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tutor Dashboard | Study with Zuhaa</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:ital,wght@0,400;0,500;0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<div class="bg-graph"></div>
+<div class="floaters" id="floaters"></div>
+
+<div class="navbar">
+  <div class="nav-inner">
+    <div class="brand">Study with Zuhaa<span class="dot">.</span></div>
+    <ul class="nav-links">
+      <li><a href="index.html">← Back to site</a></li>
+    </ul>
+  </div>
+</div>
+
+<!-- LOGIN -->
+<div class="login-wrap" id="loginWrap">
+  <h1>Tutor Login</h1>
+  <p>This dashboard is just for Zuhaa to manage availability and requests.</p>
+  <form id="loginForm">
+    <div class="field">
+      <label>Password</label>
+      <input type="password" id="passwordInput" placeholder="Enter password" required>
+    </div>
+    <button type="submit" class="btn btn-primary" style="width:100%;">Log In</button>
+    <div class="login-error" id="loginError">Incorrect password. Try again.</div>
+  </form>
+</div>
+
+<!-- DASHBOARD -->
+<div class="container admin-wrap" id="adminWrap">
+  <div class="admin-topbar">
+    <h1>Tutor Dashboard</h1>
+    <button class="logout-btn" id="logoutBtn">Log Out</button>
+  </div>
+
+  <!-- Weekly availability -->
+  <div class="admin-card">
+    <h2>Weekly Availability</h2>
+    <p>Tap a day to mark it unavailable every week. Tap again to make it available.</p>
+    <div class="day-toggles" id="dayToggles"></div>
+  </div>
+
+  <!-- One-off blocked dates -->
+  <div class="admin-card">
+    <h2>Block Specific Dates</h2>
+    <p>Use this for one-off days off, like holidays or vacations.</p>
+    <div class="add-row">
+      <input type="date" id="blockDateInput">
+      <button id="addBlockDateBtn" type="button">Block This Date</button>
+    </div>
+    <div class="chip-row" id="blockedDatesRow"></div>
+  </div>
+
+  <!-- Time slots -->
+  <div class="admin-card">
+    <h2>Time Slots</h2>
+    <p>These are the times parents can choose from when they book a session.</p>
+    <div class="add-row">
+      <input type="text" id="newTimeInput" placeholder="e.g. 7:00 PM">
+      <button id="addTimeBtn" type="button">Add Time</button>
+    </div>
+    <div class="chip-row" id="timeslotsRow"></div>
+  </div>
+
+  <!-- Requests -->
+  <div class="admin-card">
+    <h2>Tutoring Requests</h2>
+    <p>Accept a request to lock that time slot, or decline to keep it open.</p>
+    <div class="req-list" id="requestsList"></div>
+  </div>
+</div>
+
+<script src="storage.js"></script>
+<script src="script.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Contact | Study with Zuhaa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:ital,wght@0,400;0,500;0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="bg-graph"></div>
+<div class="floaters" id="floaters"></div>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <div class="nav-inner">
+    <div class="brand">Study with Zuhaa<span class="dot">.</span></div>
+    <button class="nav-toggle" id="navToggle">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Me</a></li>
+      <li><a href="book.html">Book Now</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </div>
+</div>
+
+<div class="page-hero reveal visible">
+  <h1>Contact</h1>
+  <p>Questions before booking? Send a message any time.</p>
+  <p>Any and all messages sent will go directly to Zuhaa's personal email.</p>
+</div>
+
+<!-- CONTACT -->
+<section>
+  <div class="container">
+    <div class="contact-wrap reveal">
+      <form class="contact-form" id="contactForm">
+        <div class="field">
+          <label>Name</label>
+          <input type="text" required placeholder="Your name">
+        </div>
+        <div class="field">
+          <label>Email</label>
+          <input type="email" required placeholder="you@example.com">
+        </div>
+        <div class="field">
+          <label>Message</label>
+          <textarea required placeholder="How can Zuhaa help?"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Send</button>
+        <div class="confirm-msg" id="contactConfirm">✅ Opening your email app to send this to Zuhaa now.</div>
+      </form>
+      <div class="contact-side">
+        <div class="contact-chip">905-226-6586</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <h3>Study with Zuhaa</h3>
+  <p>Online Math Tutoring</p>
+  <p>Kindergarten–Grade 10</p>
+  <div class="foot-line">Copyright © 2026 Study with Zuhaa</div>
+</footer>
+
+<script src="script.js"></script>
+<script src="contact.js"></script>
+</body>
+</html>
